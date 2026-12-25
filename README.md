@@ -1,6 +1,6 @@
-![1798211558601](image/README/1798211558601.png)![1798211562019](image/README/1798211562019.png)![1798211566289](image/README/1798211566289.png)# Assessing the Digital Divide across Indonesian Districts and Cities Using Explainable Machine Learning and the Indonesia Digital Society Index
+# Assessing the Digital Divide across Indonesian Districts and Cities Using Explainable Machine Learning and the Indonesia Digital Society Index
 
-**Authors:** Devi Nirwana, Muhammad Faisal, Desi Anggreani, Titik Khawa Abd Rahman, Rizki Yus![1798211576502](image/README/1798211576502.png)![1798211591769](image/README/1798211591769.png)![1798211606346](image/README/1798211606346.png)![1798211617092](image/README/1798211617092.png)![1798211619270](image/README/1798211619270.png)liana Bakti
+**Authors:** Devi Nirwana, Muhammad Faisal, Desi Anggreani, Titik Khawa Abd Rahman, Rizki Yusliana Bakti
 
 **Corresponding author:** Muhammad Faisal
 
