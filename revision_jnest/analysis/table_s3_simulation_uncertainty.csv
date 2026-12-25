@@ -1,0 +1,8 @@
+﻿Scenario,Mean_predicted_IMDI_3T,Change_predicted_IMDI_3T,Predicted_non3T_vs_3T_gap_pct,Predicted_Gini,Gap_reduction_pp,Change_3T_CI_low,Change_3T_CI_high,Gap_CI_low,Gap_CI_high,Gap_reduction_CI_low_pp,Gap_reduction_CI_high_pp
+Baseline,37.7438,0.0,22.579,0.0628,0.0,0.0,0.0,19.8382,25.2922,0.0,0.0
+"Infrastructure pillar, 2024 to national median",43.7396,5.9959,5.7758,0.0514,16.8032,5.4646,6.5903,4.3807,7.1825,14.9896,18.829
+"Skills pillar, 2024 to national median",37.959,0.2152,21.8842,0.0623,0.6949,0.0988,0.3434,19.2564,24.6616,0.3184,1.108
+"Empowerment pillar, 2024 to national median",38.0989,0.3551,21.4364,0.0619,1.1426,0.223,0.498,18.8826,24.0713,0.712,1.6162
+"Employment pillar, 2024 to national median",37.7318,-0.012,22.6181,0.0629,-0.0391,-0.0464,0.0225,19.9833,25.3156,-0.1517,0.0736
+All pillars to national median,43.9591,6.2153,5.2477,0.051,17.3313,5.626,6.8431,3.9834,6.5123,15.336,19.4773
+Infrastructure and Empowerment to 90th percentile,46.6502,8.9064,-0.8237,0.0499,23.4027,8.3275,9.5103,-2.139,0.5116,21.451,25.483

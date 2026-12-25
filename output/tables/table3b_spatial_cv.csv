@@ -1,0 +1,13 @@
+﻿Spesifikasi,Validasi,Model,R2,RMSE,MAE
+Model A,Provinsi nested 5-fold,OLS,0.4607,5.5788,4.4721
+Model A,Provinsi nested 5-fold,Ridge,0.4569,5.5986,4.4986
+Model A,Provinsi nested 5-fold,Random Forest,0.4007,5.8813,4.7333
+Model A,Provinsi nested 5-fold,Extra Trees,0.3917,5.9253,4.7862
+Model A,Provinsi nested 5-fold,XGBoost,0.3919,5.9239,4.7743
+Model A,Provinsi nested 5-fold,LightGBM,0.3687,6.0359,4.8625
+Model B,Provinsi nested 5-fold,OLS,0.3415,6.1649,4.9846
+Model B,Provinsi nested 5-fold,Ridge,0.3393,6.1752,4.9965
+Model B,Provinsi nested 5-fold,Random Forest,0.3294,6.2209,5.0532
+Model B,Provinsi nested 5-fold,Extra Trees,0.3477,6.1356,4.9421
+Model B,Provinsi nested 5-fold,XGBoost,0.2785,6.4527,5.2492
+Model B,Provinsi nested 5-fold,LightGBM,0.2634,6.5203,5.3431

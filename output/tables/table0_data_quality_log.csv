@@ -1,0 +1,14 @@
+﻿langkah,keterangan
+panel IMDI,"4 berkas dimuat, masing-masing 514 kab/kota, kunci nama unik"
+diagnosis kunci,kode Komdigi (prov*100+kabkota) hanya 489 unik untuk 514 baris -> 25 tabrakan kabupaten vs kota; join dialihkan ke nama wilayah
+penggabungan panel,"IMDI tidak terpetakan per tahun: {'imdi_2022': 0, 'imdi_2023': 0, 'imdi_2024': 0, 'imdi_2025': 0}"
+BPS ipm_2024,BPS_IPM_2024_KabKota.csv: 515 baris -> 514 setelah buang agregat; tidak terpetakan = 0
+BPS umur_harapan_hidup_2024,BPS_HLS_KabKota.csv: 515 baris -> 514 setelah buang agregat; tidak terpetakan = 0
+BPS rata_rata_lama_sekolah_2025,BPS_RLS_KabKota.csv: 515 baris -> 514 setelah buang agregat; tidak terpetakan = 0
+BPS persentase_penduduk_miskin_2025,BPS_Kemiskinan_KabKota.csv: 514 baris -> 514 setelah buang agregat; tidak terpetakan = 0
+BPS pengeluaran_riil_per_kapita_2025,BPS_Pengeluaran_KabKota.csv: 515 baris -> 514 setelah buang agregat; tidak terpetakan = 0
+koreksi label,kolom BPS 'harapan_lama_sekolah' bernilai 55.74-78.26 (mustahil untuk HLS 3-17 tahun) -> dinamai ulang umur_harapan_hidup_2024
+daftar 3T,"62 daerah 3T (Perpres 63/2020) dipadankan; 62 kab/kota tertandai, 0 nama tidak ditemukan, 0 nama ambigu. Daftar 3T memakai provinsi lama sehingga pemekaran Papua dipadankan lewat nama kabupaten."
+perbandingan 3T,master lama menandai 82 kab/kota tanpa dasar tertelusur; versi ini 62 sesuai lampiran Perpres 63/2020
+nilai hilang,tidak ada nilai hilang pada dataset akhir
+validasi,"514 kab/kota, kode BPS unik = 514"

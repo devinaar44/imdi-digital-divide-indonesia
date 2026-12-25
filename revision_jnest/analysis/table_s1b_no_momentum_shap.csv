@@ -1,0 +1,12 @@
+﻿Feature_key,Feature,No_momentum_mean_abs_SHAP,No_momentum_rank,Full_mean_abs_SHAP,Full_rank
+pilar_infrastruktur_2024,"Infrastructure pillar, 2024",3.4655,1,3.8385,1
+persentase_penduduk_miskin_2025,"Poverty rate (%), 2025",0.704,2,0.6047,2
+umur_harapan_hidup_2024,"Life expectancy, 2024",0.5731,3,0.4374,3
+pilar_pemberdayaan_2024,"Empowerment pillar, 2024",0.347,4,0.2735,5
+pilar_keterampilan_2024,"Skills pillar, 2024",0.2629,5,0.209,6
+pengeluaran_riil_per_kapita_2025,"Real expenditure per capita, 2025",0.2447,6,0.1916,7
+pilar_pekerjaan_2024,"Employment pillar, 2024",0.1979,7,0.1363,10
+rata_rata_lama_sekolah_2025,"Mean years of schooling, 2025",0.1707,8,0.1552,8
+is_jawa_bali,Java–Bali region,0.0627,9,0.0192,14
+is_kota,Municipality status,0.0411,10,0.0385,13
+status_3t,Underdeveloped-region status (3T),0.0096,11,0.0049,15

@@ -1,0 +1,3 @@
+﻿Targeting_rule,Designated_recipients,Recipients_with_positive_input_change,3T_regions_among_recipients,Aggregate_infrastructure_input_increase,National_mean_predicted_change,National_mean_change_CI_low,National_mean_change_CI_high,Mean_predicted_change_among_recipients,Predicted_Gini,Predicted_Gini_change,Sum_predicted_change_per_input_point
+Administrative: all 62 3T regions,62,62,62,707.47,0.7232,0.5468,0.9166,5.9959,0.0514,-0.0114,0.5255
+"Indicator: 62 lowest Infrastructure, same total input-point budget",62,62,35,707.47,0.3999,0.2942,0.5171,3.3149,0.0551,-0.0078,0.2905

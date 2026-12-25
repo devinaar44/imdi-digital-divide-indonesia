@@ -1,0 +1,4 @@
+﻿Comparison,Spearman_rho,p_value,n_features
+Random Forest SHAP vs Ridge |coefficient|,0.5393,0.038,15
+Random Forest SHAP vs OLS |coefficient|,0.5393,0.038,15
+Random Forest SHAP full vs no-momentum (common features),0.9818,0.0,11

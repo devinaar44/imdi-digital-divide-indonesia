@@ -1,0 +1,3 @@
+﻿Group,n,Mean_IMDI_2025,Median_IMDI_2025,Mean_Infrastructure_2025,Share_3T_pct,Share_Papua_provinces_pct
+Included (GADM match),497,45.5782,46.1691,55.3963,11.2676,8.0483
+Omitted (no GADM match),17,39.7302,36.6315,44.1479,35.2941,11.7647

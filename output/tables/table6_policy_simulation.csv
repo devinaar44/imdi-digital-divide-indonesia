@@ -1,0 +1,8 @@
+﻿Skenario,Model,Validasi,IMDI_rata2_nasional,IMDI_rata2_3T,Kenaikan_3T,Gap_3T_vs_Non3T_pct,Gini_prediksi
+Baseline (tanpa intervensi),Random Forest,Nested province-blocked out-of-fold,45.238,37.7438,0.0,22.579,0.0628
+Naikkan Pilar Infrastruktur 2024 daerah tertinggal ke median nasional,Random Forest,Nested province-blocked out-of-fold,45.9612,43.7396,5.9959,5.7758,0.0514
+Naikkan Pilar Keterampilan 2024 daerah tertinggal ke median nasional,Random Forest,Nested province-blocked out-of-fold,45.264,37.959,0.2152,21.8842,0.0623
+Naikkan Pilar Pemberdayaan 2024 daerah tertinggal ke median nasional,Random Forest,Nested province-blocked out-of-fold,45.2808,38.0989,0.3551,21.4364,0.0619
+Naikkan Pilar Pekerjaan 2024 daerah tertinggal ke median nasional,Random Forest,Nested province-blocked out-of-fold,45.2365,37.7318,-0.012,22.6181,0.0629
+Naikkan seluruh pilar ke median nasional,Random Forest,Nested province-blocked out-of-fold,45.9877,43.9591,6.2153,5.2477,0.051
+Naikkan Infrastruktur + Pemberdayaan ke persentil 90,Random Forest,Nested province-blocked out-of-fold,46.3123,46.6502,8.9064,-0.8237,0.0499

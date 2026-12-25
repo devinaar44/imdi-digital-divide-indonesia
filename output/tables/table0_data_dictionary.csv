@@ -1,0 +1,39 @@
+﻿variabel,deskripsi,sumber,tipe,mean,sd,min,max
+kode_bps,Kode wilayah BPS 4 digit,BPS,int64,4583.331,2697.518,1101,9708
+kode_provinsi_bps,Kode provinsi BPS,BPS,int64,45.626,27.019,11,97
+provinsi,Nama provinsi,Komdigi,str,,,,
+kabupaten_kota,Nama kabupaten/kota,Komdigi,str,,,,
+is_kota,"1 = kota, 0 = kabupaten",Turunan nama wilayah,int64,0.196,0.398,0,1
+is_jawa_bali,1 = wilayah Jawa-Bali,Turunan provinsi,int64,0.249,0.433,0,1
+status_3t,1 = daerah tertinggal (Perpres 63/2020),Bappenas/KPDT,int64,0.121,0.326,0,1
+imdi_2022,Indeks Masyarakat Digital Indonesia 2022 (0-100),Komdigi,float64,37.831,7.528,16.495,54.708
+imdi_2023,Indeks Masyarakat Digital Indonesia 2023 (0-100),Komdigi,float64,43.572,3.679,34.296,54.274
+imdi_2024,Indeks Masyarakat Digital Indonesia 2024 (0-100),Komdigi,float64,43.621,4.143,30.13,52.99
+imdi_2025,Indeks Masyarakat Digital Indonesia 2025 (0-100),Komdigi,float64,45.385,7.604,21.742,64.767
+rank_imdi_2022,Peringkat nasional IMDI 2022,Turunan,int64,257.5,148.523,1,514
+rank_imdi_2023,Peringkat nasional IMDI 2023,Turunan,int64,257.5,148.523,1,514
+rank_imdi_2024,Peringkat nasional IMDI 2024,Turunan,int64,257.35,148.51,1,514
+rank_imdi_2025,Peringkat nasional IMDI 2025,Turunan,int64,257.5,148.523,1,514
+pilar_infrastruktur_2022,Skor pilar infrastruktur IMDI 2022 (0-100),Komdigi,float64,40.954,7.597,17.02,75.59
+pilar_keterampilan_2022,Skor pilar keterampilan IMDI 2022 (0-100),Komdigi,float64,49.309,15.354,5.11,79.73
+pilar_pemberdayaan_2022,Skor pilar pemberdayaan IMDI 2022 (0-100),Komdigi,float64,22.065,7.192,1.0,38.34
+pilar_pekerjaan_2022,Skor pilar pekerjaan IMDI 2022 (0-100),Komdigi,float64,39.934,7.605,23.86,59.66
+pilar_infrastruktur_2023,Skor pilar infrastruktur IMDI 2023 (0-100),Komdigi,float64,58.161,5.175,44.37,84.35
+pilar_keterampilan_2023,Skor pilar keterampilan IMDI 2023 (0-100),Komdigi,float64,57.06,7.336,38.52,73.14
+pilar_pemberdayaan_2023,Skor pilar pemberdayaan IMDI 2023 (0-100),Komdigi,float64,26.247,3.694,16.98,36.85
+pilar_pekerjaan_2023,Skor pilar pekerjaan IMDI 2023 (0-100),Komdigi,float64,32.039,5.155,13.05,42.58
+pilar_infrastruktur_2024,Skor pilar infrastruktur IMDI 2024 (0-100),Komdigi,float64,53.86,8.532,23.6,86.0
+pilar_keterampilan_2024,Skor pilar keterampilan IMDI 2024 (0-100),Komdigi,float64,58.422,6.516,38.42,74.37
+pilar_pemberdayaan_2024,Skor pilar pemberdayaan IMDI 2024 (0-100),Komdigi,float64,25.615,3.896,16.3,37.74
+pilar_pekerjaan_2024,Skor pilar pekerjaan IMDI 2024 (0-100),Komdigi,float64,37.832,2.513,31.49,46.55
+pilar_infrastruktur_2025,Skor pilar infrastruktur IMDI 2025 (0-100),Komdigi,float64,55.024,11.008,22.889,89.908
+pilar_keterampilan_2025,Skor pilar keterampilan IMDI 2025 (0-100),Komdigi,float64,49.617,9.667,22.595,80.205
+pilar_pemberdayaan_2025,Skor pilar pemberdayaan IMDI 2025 (0-100),Komdigi,float64,35.301,12.409,6.766,59.782
+pilar_pekerjaan_2025,Skor pilar pekerjaan IMDI 2025 (0-100),Komdigi,float64,42.879,4.519,30.49,59.583
+imdi_delta_2022_2024,Perubahan skor IMDI 2022-2024,Turunan,float64,5.79,6.392,-9.846,29.518
+imdi_delta_2023_2024,Perubahan skor IMDI 2023-2024,Turunan,float64,0.049,3.756,-9.682,12.454
+ipm_2024,Indeks Pembangunan Manusia 2024,BPS,float64,71.919,6.288,36.3,88.77
+umur_harapan_hidup_2024,"Umur harapan hidup saat lahir, tahun, 2024 (koreksi label)",BPS,float64,70.409,3.392,55.74,78.26
+rata_rata_lama_sekolah_2025,"Rata-rata lama sekolah penduduk 25+, tahun, 2025",BPS,float64,8.879,1.598,2.19,13.37
+persentase_penduduk_miskin_2025,Persentase penduduk miskin 2025,BPS,float64,10.572,6.928,1.9,42.56
+pengeluaran_riil_per_kapita_2025,"Pengeluaran riil per kapita disesuaikan, ribu Rp/tahun, 2025",BPS,float64,11803.148,2887.622,4773.0,26387.0

@@ -1,0 +1,91 @@
+﻿Partisi,Kelompok,n,Variabel,Mean_SHAP,Mean_abs_SHAP
+Kota vs Kabupaten,Kota,101,Pilar Infrastruktur 2024,3.7194,4.133
+Kota vs Kabupaten,Kota,101,Pilar Keterampilan 2024,0.0263,0.1689
+Kota vs Kabupaten,Kota,101,Pilar Pemberdayaan 2024,0.1329,0.255
+Kota vs Kabupaten,Kota,101,Pilar Pekerjaan 2024,0.026,0.0786
+Kota vs Kabupaten,Kota,101,Momentum Infrastruktur 2023-24,-0.1153,0.2133
+Kota vs Kabupaten,Kota,101,Momentum Keterampilan 2023-24,0.0087,0.0624
+Kota vs Kabupaten,Kota,101,Momentum Pemberdayaan 2023-24,0.0116,0.0648
+Kota vs Kabupaten,Kota,101,Momentum Pekerjaan 2023-24,-0.025,0.0868
+Kota vs Kabupaten,Kota,101,Umur harapan hidup 2024,0.3799,0.659
+Kota vs Kabupaten,Kota,101,Rata-rata lama sekolah 2025,0.0507,0.0946
+Kota vs Kabupaten,Kota,101,Penduduk miskin (%) 2025,0.3865,0.532
+Kota vs Kabupaten,Kota,101,Pengeluaran riil per kapita 2025,0.1731,0.339
+Kota vs Kabupaten,Kota,101,Status kota,0.088,0.088
+Kota vs Kabupaten,Kota,101,Wilayah Jawa-Bali,0.007,0.0216
+Kota vs Kabupaten,Kota,101,Daerah 3T,0.0,0.0007
+Kota vs Kabupaten,Kabupaten,413,Pilar Infrastruktur 2024,-0.8092,3.7664
+Kota vs Kabupaten,Kabupaten,413,Pilar Keterampilan 2024,0.0255,0.2188
+Kota vs Kabupaten,Kabupaten,413,Pilar Pemberdayaan 2024,-0.0576,0.278
+Kota vs Kabupaten,Kabupaten,413,Pilar Pekerjaan 2024,0.0094,0.1504
+Kota vs Kabupaten,Kabupaten,413,Momentum Infrastruktur 2023-24,0.0124,0.3318
+Kota vs Kabupaten,Kabupaten,413,Momentum Keterampilan 2023-24,-0.0049,0.1088
+Kota vs Kabupaten,Kabupaten,413,Momentum Pemberdayaan 2023-24,0.0012,0.1197
+Kota vs Kabupaten,Kabupaten,413,Momentum Pekerjaan 2023-24,-0.0209,0.162
+Kota vs Kabupaten,Kabupaten,413,Umur harapan hidup 2024,-0.1616,0.3832
+Kota vs Kabupaten,Kabupaten,413,Rata-rata lama sekolah 2025,-0.0005,0.1701
+Kota vs Kabupaten,Kabupaten,413,Penduduk miskin (%) 2025,-0.0253,0.6224
+Kota vs Kabupaten,Kabupaten,413,Pengeluaran riil per kapita 2025,-0.0585,0.1555
+Kota vs Kabupaten,Kabupaten,413,Status kota,-0.0264,0.0264
+Kota vs Kabupaten,Kabupaten,413,Wilayah Jawa-Bali,-0.0043,0.0186
+Kota vs Kabupaten,Kabupaten,413,Daerah 3T,-0.0018,0.0059
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Pilar Infrastruktur 2024,4.5858,4.5858
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Pilar Keterampilan 2024,0.045,0.1338
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Pilar Pemberdayaan 2024,0.0853,0.2693
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Pilar Pekerjaan 2024,0.0353,0.0937
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Momentum Infrastruktur 2023-24,-0.097,0.178
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Momentum Keterampilan 2023-24,-0.0008,0.0699
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Momentum Pemberdayaan 2023-24,0.0058,0.0827
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Momentum Pekerjaan 2023-24,-0.0135,0.0774
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Umur harapan hidup 2024,0.4537,0.6249
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Rata-rata lama sekolah 2025,-0.0352,0.1917
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Penduduk miskin (%) 2025,0.1582,0.4889
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Pengeluaran riil per kapita 2025,0.1242,0.2292
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Status kota,-0.0052,0.077
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Wilayah Jawa-Bali,0.0334,0.0342
+Jawa-Bali vs Luar Jawa-Bali,Jawa-Bali,128,Daerah 3T,0.0003,0.0006
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Pilar Infrastruktur 2024,-1.4133,3.5906
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Pilar Keterampilan 2024,0.0192,0.234
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Pilar Pemberdayaan 2024,-0.0551,0.2749
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Pilar Pekerjaan 2024,0.0052,0.1505
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Momentum Infrastruktur 2023-24,0.0152,0.3518
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Momentum Keterampilan 2023-24,-0.0027,0.1096
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Momentum Pemberdayaan 2023-24,0.0024,0.1176
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Momentum Pekerjaan 2023-24,-0.0244,0.1704
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Umur harapan hidup 2024,-0.224,0.3752
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Rata-rata lama sekolah 2025,0.0244,0.1432
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Penduduk miskin (%) 2025,0.0216,0.6431
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Pengeluaran riil per kapita 2025,-0.0585,0.1791
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Status kota,-0.0035,0.0258
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Wilayah Jawa-Bali,-0.0139,0.0142
+Jawa-Bali vs Luar Jawa-Bali,Luar Jawa-Bali,386,Daerah 3T,-0.0021,0.0063
+Daerah 3T vs Non-3T,Daerah 3T,62,Pilar Infrastruktur 2024,-5.8401,6.0485
+Daerah 3T vs Non-3T,Daerah 3T,62,Pilar Keterampilan 2024,-0.039,0.2257
+Daerah 3T vs Non-3T,Daerah 3T,62,Pilar Pemberdayaan 2024,-0.1701,0.2281
+Daerah 3T vs Non-3T,Daerah 3T,62,Pilar Pekerjaan 2024,-0.0015,0.1561
+Daerah 3T vs Non-3T,Daerah 3T,62,Momentum Infrastruktur 2023-24,0.3377,0.5048
+Daerah 3T vs Non-3T,Daerah 3T,62,Momentum Keterampilan 2023-24,-0.013,0.2535
+Daerah 3T vs Non-3T,Daerah 3T,62,Momentum Pemberdayaan 2023-24,-0.0149,0.1339
+Daerah 3T vs Non-3T,Daerah 3T,62,Momentum Pekerjaan 2023-24,0.0574,0.2406
+Daerah 3T vs Non-3T,Daerah 3T,62,Umur harapan hidup 2024,-0.4098,0.4098
+Daerah 3T vs Non-3T,Daerah 3T,62,Rata-rata lama sekolah 2025,-0.0919,0.2421
+Daerah 3T vs Non-3T,Daerah 3T,62,Penduduk miskin (%) 2025,-0.9155,0.9564
+Daerah 3T vs Non-3T,Daerah 3T,62,Pengeluaran riil per kapita 2025,-0.2733,0.2868
+Daerah 3T vs Non-3T,Daerah 3T,62,Status kota,-0.0144,0.0144
+Daerah 3T vs Non-3T,Daerah 3T,62,Wilayah Jawa-Bali,-0.0194,0.0194
+Daerah 3T vs Non-3T,Daerah 3T,62,Daerah 3T,-0.0195,0.0214
+Daerah 3T vs Non-3T,Non-3T,452,Pilar Infrastruktur 2024,0.8928,3.5353
+Daerah 3T vs Non-3T,Non-3T,452,Pilar Keterampilan 2024,0.0345,0.2067
+Daerah 3T vs Non-3T,Non-3T,452,Pilar Pemberdayaan 2024,0.0004,0.2797
+Daerah 3T vs Non-3T,Non-3T,452,Pilar Pekerjaan 2024,0.0146,0.1336
+Daerah 3T vs Non-3T,Non-3T,452,Momentum Infrastruktur 2023-24,-0.0608,0.2816
+Daerah 3T vs Non-3T,Non-3T,452,Momentum Keterampilan 2023-24,-0.0007,0.0786
+Daerah 3T vs Non-3T,Non-3T,452,Momentum Pemberdayaan 2023-24,0.0057,0.1055
+Daerah 3T vs Non-3T,Non-3T,452,Momentum Pekerjaan 2023-24,-0.0325,0.1344
+Daerah 3T vs Non-3T,Non-3T,452,Umur harapan hidup 2024,-0.0066,0.4412
+Daerah 3T vs Non-3T,Non-3T,452,Rata-rata lama sekolah 2025,0.0234,0.1433
+Daerah 3T vs Non-3T,Non-3T,452,Penduduk miskin (%) 2025,0.1888,0.5564
+Daerah 3T vs Non-3T,Non-3T,452,Pengeluaran riil per kapita 2025,0.0227,0.1785
+Daerah 3T vs Non-3T,Non-3T,452,Status kota,-0.0025,0.0418
+Daerah 3T vs Non-3T,Non-3T,452,Wilayah Jawa-Bali,0.0003,0.0191
+Daerah 3T vs Non-3T,Non-3T,452,Daerah 3T,0.001,0.0026

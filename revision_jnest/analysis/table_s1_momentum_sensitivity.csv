@@ -1,0 +1,7 @@
+﻿Specification,Validation,Model,R2,RMSE,MAE
+Without momentum (11 features),Random nested 5-fold,OLS,0.452,5.6236,4.5019
+Without momentum (11 features),Province-blocked nested 5-fold,OLS,0.4429,5.67,4.5306
+Without momentum (11 features),Random nested 5-fold,Ridge,0.4534,5.6163,4.496
+Without momentum (11 features),Province-blocked nested 5-fold,Ridge,0.442,5.6748,4.5405
+Without momentum (11 features),Random nested 5-fold,Random Forest,0.4332,5.7193,4.6111
+Without momentum (11 features),Province-blocked nested 5-fold,Random Forest,0.3905,5.9308,4.7613

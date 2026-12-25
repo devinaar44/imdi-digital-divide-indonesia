@@ -1,0 +1,16 @@
+﻿Variabel,Koef_terstandardisasi,Korelasi_bivariat,Tanda_berbalik
+Pilar Infrastruktur 2024,5.2088,0.6623,False
+Penduduk miskin (%) 2025,-1.3972,-0.4853,False
+Momentum Infrastruktur 2023-24,-1.3802,0.4852,True
+Pilar Pekerjaan 2024,-1.1717,-0.0521,False
+Pilar Pemberdayaan 2024,1.1424,0.3759,False
+Momentum Pekerjaan 2023-24,0.9118,0.031,False
+Rata-rata lama sekolah 2025,-0.6195,0.3152,True
+Status kota,0.5923,0.3335,False
+Wilayah Jawa-Bali,-0.5414,0.3978,True
+Umur harapan hidup 2024,0.4991,0.5175,False
+Momentum Keterampilan 2023-24,0.3245,0.0629,False
+Pengeluaran riil per kapita 2025,-0.2926,0.5262,True
+Momentum Pemberdayaan 2023-24,-0.2871,0.099,True
+Daerah 3T,0.175,-0.374,True
+Pilar Keterampilan 2024,-0.0154,0.235,True

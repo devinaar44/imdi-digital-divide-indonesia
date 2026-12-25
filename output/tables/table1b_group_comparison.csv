@@ -1,0 +1,4 @@
+﻿Perbandingan,n_A,n_B,Mean_A,Mean_B,Selisih,Gap_Persen,Mann_Whitney_U,p_value,Cliffs_delta
+Kota vs Kabupaten,101,413,50.5087,44.1317,6.377,14.45,31250.0,0.0,0.4983
+Jawa-Bali vs Luar Jawa-Bali,128,386,50.6332,43.6443,6.9889,16.0133,37960.0,0.0,0.5366
+Non-3T vs Daerah 3T,452,62,46.4372,37.7123,8.7249,23.1354,22852.0,0.0,0.6309

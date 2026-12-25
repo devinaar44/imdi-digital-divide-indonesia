@@ -1,0 +1,16 @@
+﻿Variabel,Mean_abs_SHAP,Kontribusi_pct,Korelasi_dgn_target,Arah_rata_rata
+Pilar Infrastruktur 2024,3.8385,58.3963,0.6623,0.933
+Penduduk miskin (%) 2025,0.6047,9.1989,-0.4853,-0.8352
+Umur harapan hidup 2024,0.4374,6.6546,0.5175,0.7511
+Momentum Infrastruktur 2023-24,0.3085,4.6935,0.4852,-0.7055
+Pilar Pemberdayaan 2024,0.2735,4.1607,0.3759,0.8614
+Pilar Keterampilan 2024,0.209,3.18,0.235,0.662
+Pengeluaran riil per kapita 2025,0.1916,2.9143,0.5262,0.671
+Rata-rata lama sekolah 2025,0.1552,2.3618,0.3152,0.3359
+Momentum Pekerjaan 2023-24,0.1472,2.24,0.031,0.7843
+Pilar Pekerjaan 2024,0.1363,2.0739,-0.0521,-0.6254
+Momentum Pemberdayaan 2023-24,0.1089,1.6573,0.099,0.6146
+Momentum Keterampilan 2023-24,0.0997,1.5166,0.0629,0.3188
+Status kota,0.0385,0.5863,0.3335,0.8116
+Wilayah Jawa-Bali,0.0192,0.2914,0.3978,0.8993
+Daerah 3T,0.0049,0.0745,-0.374,-0.5749

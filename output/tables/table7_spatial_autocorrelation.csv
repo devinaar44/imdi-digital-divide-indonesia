@@ -1,0 +1,10 @@
+﻿Variabel,Moran_I,E_I,z_score,p_value,Interpretasi
+IMDI 2022,0.4582,-0.002,20.4409,0.001,mengelompok kuat
+IMDI 2023,0.449,-0.002,18.0975,0.001,mengelompok kuat
+IMDI 2024,0.4677,-0.002,19.1545,0.001,mengelompok kuat
+IMDI 2025,0.4229,-0.002,17.8992,0.001,mengelompok kuat
+Pilar Infrastruktur 2025,0.7516,-0.002,31.9746,0.001,mengelompok kuat
+Pilar Keterampilan 2025,0.1399,-0.002,5.8038,0.001,mengelompok lemah
+Pilar Pemberdayaan 2025,0.3024,-0.002,12.5037,0.001,mengelompok kuat
+Pilar Pekerjaan 2025,0.171,-0.002,7.074,0.001,mengelompok sedang
+Sisaan Ridge (nested CV antarprovinsi),0.1099,-0.002,4.5553,0.001,mengelompok lemah
